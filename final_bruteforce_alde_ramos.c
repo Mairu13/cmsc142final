@@ -134,11 +134,11 @@ int main() {
     tasks = malloc(n * sizeof(Task));
     best_schedule = malloc(n * sizeof(int));
     
-    tasks[0] = (Task){1, 0, 3, 2};
-    tasks[1] = (Task){2, 1, 2, 3};
-    tasks[2] = (Task){3, 2, 4, 1};
-    tasks[3] = (Task){4, 0, 2, 4};
-    tasks[4] = (Task){5, 3, 1, 2};
+    tasks[0] = (Task){1, 0, 8, 1};
+    tasks[1] = (Task){2, 1, 1, 10};
+    tasks[2] = (Task){3, 0, 3, 2};
+    tasks[3] = (Task){4, 5, 2, 4};
+    tasks[4] = (Task){5, 0, 4, 3};
     
     brute_force_solve();
     print_schedule(best_schedule, "Optimal Schedule");

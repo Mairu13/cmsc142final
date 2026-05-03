@@ -7,7 +7,7 @@
 */
 
 /*
- * Greedy Heuristic Solution for Minimum Sequencing with Release Times
+ * Greedy Solution for Minimum Sequencing with Release Times
  * Always pick the available task with the highest (Weight / Processing Time) ratio.
  * Time Complexity: O(n^2)
  */
@@ -115,12 +115,13 @@ int main() {
     n = 5;
     tasks = malloc(n * sizeof(Task));
     greedy_schedule = malloc(n * sizeof(int));
-    
-    tasks[0] = (Task){1, 0, 3, 2, 0};
-    tasks[1] = (Task){2, 1, 2, 3, 0};
-    tasks[2] = (Task){3, 2, 4, 1, 0};
-    tasks[3] = (Task){4, 0, 2, 4, 0};
-    tasks[4] = (Task){5, 3, 1, 2, 0};
+
+    // ID, Release time, Processing time, Weight, is completed
+    tasks[0] = (Task){1, 0, 8, 1, 0};
+    tasks[1] = (Task){2, 1, 1, 10, 0};
+    tasks[2] = (Task){3, 0, 3, 2, 0};
+    tasks[3] = (Task){4, 5, 2, 4, 0};
+    tasks[4] = (Task){5, 0, 4, 3, 0};
     
     greedy_solve();
     print_schedule(greedy_schedule, "Greedy Schedule");
